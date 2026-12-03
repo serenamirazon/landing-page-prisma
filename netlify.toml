@@ -1,0 +1,8 @@
+# Sitio estático: sin paso de compilación.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
